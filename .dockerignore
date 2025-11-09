@@ -1,0 +1,39 @@
+# Ignore development and system files
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+.venv/
+*.log
+
+# Ignore Git and version control
+.git/
+.gitignore
+.gitattributes
+
+# Ignore Docker files
+.dockerignore
+Dockerfile.dev
+
+# Ignore test files
+**/tests/
+**/__tests__/
+*.test.js
+*.spec.js
+
+# Ignore documentation
+docs/
+*.md
+LICENSE
+
+# Ignore development configs
+.vscode/
+.idea/
+.editorconfig
+*.config.js
+*.config.ts
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
